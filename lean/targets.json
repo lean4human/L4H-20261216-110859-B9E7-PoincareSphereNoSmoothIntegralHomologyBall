@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110859-B9E7-PoincareSphereNoSmoothIntegralHomologyBall",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c60e50a7134a14a030ef346344d9cbe660757a0dff6505aada9c4f54f62c7454",
+      "source": {
+        "revision": "a888d81769f78a414582d044af0ca6c9bcf24363",
+        "path": "README.md",
+        "sha256": "1b0946967eb256f6d3739200c909b3a0c19fbef41c06d6c8ab74f3894f583806",
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Vladimir Rokhlin"
+        ],
+        "locator": "Open Problem Garden, node 37145, Discussion, Poincare Dodecahedral space",
+        "prior_credit": "The Garden cites the nonzero Rokhlin invariant. Şavk computes it from the signature of the negative E8 plumbing."
+      },
+      "reading": {
+        "en": {
+          "statement": "The Poincaré homology sphere $\\Sigma(2,3,5)$ does not bound a smooth integral homology four-ball.",
+          "title": "The Poincaré sphere does not bound a smooth integral homology ball",
+          "value": "This is a negative instance of the integral decision problem."
+        },
+        "zh": {
+          "statement": "庞加莱同调球面 $\\Sigma(2,3,5)$ 不能作为光滑整数同调四球的边界。",
+          "title": "庞加莱球面不能界定光滑整数同调四球",
+          "value": "这是整数系数判定问题的一个否定实例。"
+        }
+      }
+    }
+  }
 }
