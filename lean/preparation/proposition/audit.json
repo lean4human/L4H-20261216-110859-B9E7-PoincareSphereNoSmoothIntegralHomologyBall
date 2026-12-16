@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Reversing its orientation does not change its nonzero mod-two Rokhlin invariant.",
+      "clause": "link",
+      "conclusion": "This realizes the Poincaré homology sphere described in Section 4 of the cited survey.",
+      "definitions": "The link is the intersection of the complex hypersurface with the unit sphere in complex three-space.",
+      "dependencies": "The Brieskorn link description identifies the dodecahedral space with the link of exponents two, three and five.",
+      "hypotheses": "The polynomial is weighted homogeneous and the nonzero-radius link is the relevant smooth three-manifold.",
+      "nonvacuity": "The hypersurface has nonzero solutions that can be rescaled to its unit link by the weighted action.",
+      "quantifiers": "The target fixes one particular boundary type, using the three specified complex exponents.",
+      "scope_and_credit": "The survey identifies the space explicitly and the Garden invokes its Rokhlin obstruction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Either orientation of the link gives the same obstruction because minus one equals one modulo two.",
+      "clause": "negative",
+      "conclusion": "A smooth spin integral homology ball has signature zero and cannot have a boundary with nonzero Rokhlin invariant.",
+      "definitions": "A witness would have a whole boundary homeomorphic to the specified Brieskorn link.",
+      "dependencies": "The survey computes signature minus eight for the negative E-eight plumbing and hence Rokhlin invariant one.",
+      "hypotheses": "The argument requires smoothness and acyclicity over the integers.",
+      "nonvacuity": "The ordinary sphere admits a disk filling, so the universal model of fillings is not empty.",
+      "quantifiers": "The negated existential excludes every compact smooth integral homology ball with the indicated boundary.",
+      "scope_and_credit": "This is the concrete nonbounding assertion in the source Discussion, with the integral coefficient convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The group in degree zero must retain one copy of the coefficient ring, so the witness cannot be empty.",
+      "clause": "homology",
+      "conclusion": "The first and second Stiefel–Whitney classes vanish, and the signature is zero.",
+      "definitions": "The module is a copy of the integers in degree zero and a trivial module in each positive degree.",
+      "dependencies": "The universal coefficient theorem gives the mod-two vanishing and the smooth signature divisibility theorem gives the obstruction.",
+      "hypotheses": "Integral acyclicity forces the first and second cohomology with mod-two coefficients to vanish.",
+      "nonvacuity": "The standard compact four-disk satisfies the required positive answer for these homology conditions.",
+      "quantifiers": "For a proposed filling the homology condition is tested in every natural degree over the integers.",
+      "scope_and_credit": "The argument applies to integral homology balls without a contractibility hypothesis.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A closed four-manifold does not meet the boundary requirement because the link is nonempty.",
+      "clause": "boundary",
+      "conclusion": "A boundary identification carries the Rokhlin obstruction to the hypothetical filling.",
+      "definitions": "Boundary points are defined using the smooth real half-space model.",
+      "dependencies": "Moise uniqueness identifies the topological three-manifold with the relevant smooth boundary up to diffeomorphism.",
+      "hypotheses": "The filling is assumed compact, Hausdorff and second countable before the boundary test.",
+      "nonvacuity": "A smooth four-disk demonstrates the use of the intrinsic boundary operator for a nonempty boundary.",
+      "quantifiers": "The entire intrinsic boundary of the proposed four-manifold must be homeomorphic to the chosen link.",
+      "scope_and_credit": "Because the mod-two invariant is unchanged by orientation reversal, an unoriented boundary identification suffices.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2cc5658b1d66a22f5b37ee930c4faef2a924f57aa2d8d4973df5af9478016704",
+  "repository": "lean4human/L4H-20261216-110859-B9E7-PoincareSphereNoSmoothIntegralHomologyBall",
+  "reviewer_operation": "site-review-_CJWjaA71ROj4LDeKfn7knuArwGArVQJXW9s4Byevxg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The Brieskorn link of exponents two, three and five is the oriented Poincaré homology sphere up to reversing orientation. The putative integral homology ball has vanishing positive-degree mod-two cohomology and signature zero, so it is spin and its boundary has zero Rokhlin invariant. The cited computation via the negative E-eight plumbing gives invariant one. Changing orientation leaves that value unchanged.",
+  "source_digest": "1b0946967eb256f6d3739200c909b3a0c19fbef41c06d6c8ab74f3894f583806",
+  "target_id": "proposition"
+}
